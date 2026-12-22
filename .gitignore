@@ -1,0 +1,6 @@
+huntech
+*.exe
+*.o
+.idea/
+.vscode/
+cmake-build-*/

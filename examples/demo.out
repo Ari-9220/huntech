@@ -1,0 +1,14 @@
+addSquad: SUCCESS
+addSquad: SUCCESS
+addHunter: SUCCESS
+addHunter: SUCCESS
+addHunter: SUCCESS
+squadDuel: SUCCESS, 1
+getIthCollectiveAuraSquad: SUCCESS, 2
+forceJoin: SUCCESS
+getPartialNenAbility: SUCCESS, Enhancer:1, Emitter:1, Transmuter:0, Conjurer:1, Manipulator:0, Specialist:0
+getHunterFightsNumber: SUCCESS, 2
+getSquadExperience: SUCCESS, 3
+removeSquad: SUCCESS
+getPartialNenAbility: FAILURE
+getHunterFightsNumber: SUCCESS, 3

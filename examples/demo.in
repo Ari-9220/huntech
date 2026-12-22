@@ -1,0 +1,14 @@
+addSquad 1
+addSquad 2
+addHunter 10 1 Enhancer 5 0
+addHunter 11 1 Emitter 7 2
+addHunter 20 2 Conjurer 3 1
+squadDuel 1 2
+getIthCollectiveAuraSquad 1
+forceJoin 1 2
+getPartialNenAbility 20
+getHunterFightsNumber 20
+getSquadExperience 1
+removeSquad 1
+getPartialNenAbility 20
+getHunterFightsNumber 11
