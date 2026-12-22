@@ -2,7 +2,7 @@
 
 An in-memory system, written in C++14, that tracks hunters and the squads they belong to. Squads can duel, absorb one another, and be ranked by strength. All the data structures are implemented from scratch, without STL containers.
 
-Built by Ariel Adler ([Ari-9220](https://github.com/Ari-9220)) and Gil ([gil7s](https://github.com/gil7s)) for the Data Structures course at the Technion (winter 2025-26).
+Built by Ariel Adler ([Ari-9220](https://github.com/Ari-9220)) and Gil ([Gil-Shahar](https://github.com/Gil-Shahar)) for the Data Structures course at the Technion (winter 2025-26).
 
 ## Data structures
 
